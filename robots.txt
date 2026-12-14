@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huahai10086-eng.github.io/over-the-hill-trail-notes/sitemap.xml
